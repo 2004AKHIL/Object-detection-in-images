@@ -1,2 +1,1 @@
-# Object-detection-in-images
-Developed an ML model that detects an objects in images 
+This project uses the YOLOv8 model for object detection in images. It trains the model to locate and classify objects with high accuracy. By preprocessing data, annotating images, and evaluating results, the project shows how YOLOv8 provides fast and reliable detection.
